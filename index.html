@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nguyễn Minh Anh — Digital Transformation & Operations Manager</title>
+  <meta name="description" content="Portfolio của Nguyễn Minh Anh: hơn 9 năm kinh nghiệm cải tiến quy trình, dashboard vận hành, chuyển đổi số và AI adoption.">
+  <meta name="theme-color" content="#1f4f14">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Nguyễn Minh Anh — Digital Transformation & Operations Manager">
+  <meta property="og:description" content="Biến vấn đề vận hành phức tạp thành quy trình rõ ràng, dữ liệu dễ ra quyết định và công cụ mà mọi người thật sự sử dụng.">
+  <meta property="og:image" content="assets/avatar.jpg">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314264a'/%3E%3Ctext x='32' y='43' font-family='Arial' font-size='28' font-weight='700' text-anchor='middle' fill='white'%3EMA%3C/text%3E%3C/svg%3E">
+  <script>
+    /* Áp dụng giao diện đã lưu trước khi vẽ trang để tránh nhấp nháy */
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('pf-theme'); } catch (e) {}
+      if (!t) t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Bỏ qua điều hướng</a>
+
+  <header class="site-header" id="top-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Về đầu trang">
+        <span class="brand-mark" aria-hidden="true">MA</span>
+        <span class="brand-name" id="brand-name">Nguyễn Minh Anh</span>
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="Điều hướng chính">
+        <a href="#about" data-section="about">Giới thiệu</a>
+        <a href="#projects" data-section="projects">Dự án</a>
+        <a href="#experience" data-section="experience">Kinh nghiệm</a>
+        <a href="#skills" data-section="skills">Kỹ năng</a>
+        <a href="#testimonials" data-section="testimonials">Đánh giá</a>
+        <a href="#contact" data-section="contact">Liên hệ</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Chuyển giao diện sáng/tối" title="Chuyển giao diện sáng/tối">
+          <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg>
+        </button>
+        <button class="icon-btn menu-btn" id="menu-toggle" type="button" aria-label="Mở menu" aria-expanded="false" aria-controls="main-nav">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow" id="hero-badge"></p>
+          <h1 id="hero-title"></h1>
+          <p class="hero-role" id="hero-role"></p>
+          <p class="hero-tagline" id="hero-tagline"></p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#projects">Xem dự án</a>
+            <a class="btn btn-ghost" id="cv-link" href="#" download>Tải CV (PDF)</a>
+          </div>
+          <p class="hero-meta" id="hero-meta"></p>
+        </div>
+        <div class="hero-photo">
+          <img id="hero-img" alt="" width="450" height="562" fetchpriority="high">
+        </div>
+      </div>
+    </section>
+
+    <!-- SỐ LIỆU -->
+    <section class="stats-band" aria-label="Số liệu nổi bật">
+      <div class="container">
+        <ul class="stats-grid" id="stats-grid"></ul>
+      </div>
+    </section>
+
+    <!-- GIỚI THIỆU -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Giới thiệu</p>
+          <h2 id="about-title">Bắt đầu từ vấn đề, không bắt đầu từ công nghệ</h2>
+        </header>
+        <div class="about-grid">
+          <div class="about-text" id="about-text"></div>
+          <div class="principles" id="principles"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DỰ ÁN -->
+    <section class="section section-alt" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Dự án tiêu biểu</p>
+          <h2 id="projects-title">Từ vấn đề thực tế đến kết quả đo được</h2>
+          <p class="section-lead">Chọn một dự án để xem bối cảnh, vai trò của tôi, giải pháp và kết quả.</p>
+        </header>
+        <div class="filters" id="filters" role="group" aria-label="Lọc dự án theo nhóm"></div>
+        <div class="project-grid" id="project-grid"></div>
+        <p class="empty-note" id="projects-empty" hidden>Chưa có dự án nào trong nhóm này.</p>
+      </div>
+    </section>
+
+    <!-- KINH NGHIỆM -->
+    <section class="section" id="experience" aria-labelledby="exp-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Kinh nghiệm</p>
+          <h2 id="exp-title">Hơn 9 năm trong Operations và Digital Transformation</h2>
+        </header>
+        <ol class="timeline" id="timeline"></ol>
+      </div>
+    </section>
+
+    <!-- KỸ NĂNG -->
+    <section class="section section-alt" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Kỹ năng · Học vấn · Chứng chỉ</p>
+          <h2 id="skills-title">Năng lực chính</h2>
+        </header>
+        <div class="skills-grid" id="skills-grid"></div>
+        <div class="edu-grid">
+          <div class="card" id="edu-card"></div>
+          <div class="card" id="cert-card"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section" id="testimonials" aria-labelledby="testi-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Đồng nghiệp nói gì</p>
+          <h2 id="testi-title">Nhận xét từ những người đã làm việc cùng</h2>
+        </header>
+        <div class="testi-grid" id="testi-grid"></div>
+        <p class="fine-print">Testimonial là dữ liệu giả lập phục vụ bài thực hành.</p>
+      </div>
+    </section>
+
+    <!-- QUAN TÂM & CƠ HỘI -->
+    <section class="section section-alt" id="interests" aria-labelledby="interests-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Chủ đề quan tâm &amp; cơ hội</p>
+          <h2 id="interests-title">Tôi đang tìm kiếm điều gì</h2>
+        </header>
+        <div class="interest-grid">
+          <div class="card">
+            <h3>Cơ hội tôi quan tâm</h3>
+            <ul class="chips" id="opp-chips"></ul>
+            <p id="opp-text"></p>
+          </div>
+          <div class="card">
+            <h3>Chủ đề tôi theo đuổi</h3>
+            <ul class="chips chips-soft" id="topic-chips"></ul>
+            <p id="outside-text"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LIÊN HỆ -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">Liên hệ</p>
+          <h2 id="contact-title">Cùng trao đổi về dự án tiếp theo</h2>
+          <p class="section-lead" id="contact-lead"></p>
+          <ul class="contact-list" id="contact-list"></ul>
+        </div>
+        <form class="card contact-form" id="contact-form" novalidate>
+          <h3>Gửi lời nhắn</h3>
+          <div class="field">
+            <label for="cf-name">Họ và tên</label>
+            <input id="cf-name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="cf-email">Email của bạn</label>
+            <input id="cf-email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="cf-message">Nội dung</label>
+            <textarea id="cf-message" name="message" rows="5" required></textarea>
+          </div>
+          <p class="form-error" id="cf-error" role="alert" hidden></p>
+          <button class="btn btn-primary" type="submit">Soạn email gửi Minh Anh</button>
+          <p class="fine-print" id="cf-hint">Nút này sẽ mở ứng dụng email của bạn với nội dung đã điền sẵn. Nội dung bạn đang gõ được lưu tạm trên trình duyệt này.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p id="footer-note"></p>
+      <p class="footer-actions">
+        <button class="link-btn" type="button" id="print-btn">In / Lưu PDF trang này</button>
+        <a href="#top">Lên đầu trang ↑</a>
+      </p>
+    </div>
+  </footer>
+
+  <button class="to-top" id="to-top" type="button" aria-label="Lên đầu trang" hidden>↑</button>
+
+  <!-- CHI TIẾT DỰ ÁN -->
+  <dialog class="project-dialog" id="project-dialog" aria-labelledby="pd-title">
+    <div class="pd-shell">
+      <div class="pd-bar">
+        <span class="pd-count" id="pd-count"></span>
+        <button class="btn btn-ghost btn-sm" type="button" id="pd-close">Đóng ✕</button>
+      </div>
+      <div class="pd-body" id="pd-body"></div>
+      <div class="pd-nav">
+        <button class="btn btn-ghost" type="button" id="pd-prev">← Dự án trước</button>
+        <button class="btn btn-ghost" type="button" id="pd-next">Dự án sau →</button>
+      </div>
+    </div>
+  </dialog>
+
+  <noscript><p class="noscript">Trang này cần bật JavaScript để hiển thị nội dung.</p></noscript>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
